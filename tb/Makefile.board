@@ -1,0 +1,12 @@
+SIM ?= icarus
+TOPLEVEL_LANG = verilog
+RTL = $(PWD)/../rtl
+BRD = $(PWD)/../board/arty_a7
+VERILOG_SOURCES = $(RTL)/feed_parser.sv $(RTL)/book.sv $(RTL)/strategy.sv \
+                  $(RTL)/risk_gate.sv $(RTL)/order_encoder.sv $(RTL)/tick_to_trade.sv \
+                  $(BRD)/uart.sv $(BRD)/arty_top.sv
+COCOTB_TOPLEVEL = arty_top
+COCOTB_TEST_MODULES = test_arty_top
+COMPILE_ARGS += -g2012 -Party_top.CLKS_PER_BIT=8
+SIM_BUILD = sim_build_board
+include $(shell cocotb-config --makefiles)/Makefile.sim

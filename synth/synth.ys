@@ -1,0 +1,3 @@
+read_verilog -sv ../rtl/feed_parser.sv ../rtl/book.sv ../rtl/strategy.sv ../rtl/risk_gate.sv ../rtl/order_encoder.sv ../rtl/tick_to_trade.sv top_synth.sv
+synth_ecp5 -top top_synth -json build/top.json
+tee -o build/utilization.txt stat

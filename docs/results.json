@@ -1,0 +1,55 @@
+{
+  "random_feed_vs_golden": {
+    "test": "random_feed_vs_golden",
+    "messages": 200000,
+    "feed_bytes": 2189071,
+    "cycles": 2189071,
+    "msgs_per_cycle": 0.0914,
+    "signals": 32218,
+    "orders": 17864,
+    "orders_matched_model": 17864,
+    "risk_rejects": {
+      "kill": 0,
+      "qty": 0,
+      "pos": 1516,
+      "rate": 12838
+    },
+    "final_position": 519,
+    "latency_cycles": [
+      [
+        5,
+        17864
+      ]
+    ]
+  },
+  "random_gaps": {
+    "test": "random_gaps",
+    "messages": 40000,
+    "orders": 3152,
+    "latency_cycles": [
+      [
+        5,
+        3152
+      ]
+    ]
+  },
+  "parse_error_resync": {
+    "test": "parse_error_resync",
+    "junk_bytes": 498,
+    "messages": 3000
+  },
+  "risk_limits": {
+    "test": "risk_limits",
+    "orders": 360,
+    "risk_rejects": {
+      "kill": 0,
+      "qty": 106,
+      "pos": 137,
+      "rate": 247
+    }
+  },
+  "kill_switch": {
+    "test": "kill_switch",
+    "blocked": 466
+  }
+}
